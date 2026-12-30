@@ -1,0 +1,8 @@
+# How many trials reveal a Dicke rotation?
+
+Large Fisher information can overstate what a single spin experiment resolves. Mix k+1 central Dicke levels uniformly, lose k particles and test a transverse rotation on r independent blocks. For even n ≥ k³ and growing even k, the **crossover occurs at roughly √k trials**.
+
+Begin with README.md. Use science/results.md for hypotheses, resource accounting and statements.
+Read science/finite-angles.md for from finite rotations to a test on r blocks. Keep the assumptions in science/results.md with any quotation of the result.
+For study follow learning/README.md through M01–M30. Check prior work in references/README.md.
+Use verification/README.md to interpret verification/check.py. Finite examples test mechanisms and conventions.
