@@ -15,6 +15,12 @@ An edge of the occupied band contributes strongly to the local sensitivity. Only
 - [Learning guide and 30 milestones](learning/README.md) · [Bibliography and comparisons](references/README.md) · [Reader map](llms.txt)
 - Run `python3 verification/check.py` from the repository root. [Requirements and expected output](verification/README.md)
 
+## A single rotation test after counting
+
+At half emission the limiting single-test advantage over all separable probes starts above efficiency 0.89546731. A joint readout resolves an azimuth that the count alone discards.
+
+[Derivation](science/count-threshold.md) · [Dicke-Counting-Entanglement](https://github.com/GoGoKo699/Dicke-Counting-Entanglement)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
