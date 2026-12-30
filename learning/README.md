@@ -72,4 +72,10 @@ Read each entry after the preceding one. The first group builds the vocabulary f
 
 **M30 · Why does Fisher information overpromise?** Relate slope to rare occupancy.
 
+**Application.** Estimate the transverse shift on a finite window of Fourier vectors. Compare averaging distances with mixing count distributions. [Check the argument](../science/count-threshold.md).
+
 [Overview](../README.md) · [Sources](../references/README.md)
+
+## A single rotation test after counting
+
+Read G. Tóth and I. Apellaniz, [*Quantum metrology from a quantum information science perspective*](https://arxiv.org/pdf/1405.4878), v4, §§2.3 and 4.2. Estimate the transverse shift on a finite window of Fourier vectors. Compare averaging distances with mixing count distributions. Then follow the [joint argument](../science/count-threshold.md).
